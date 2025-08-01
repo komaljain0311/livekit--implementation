@@ -1,0 +1,42 @@
+site_name: LiveKit Voice Assistant Setup
+site_description: Documentation for setting up the Cogent Infotech LiveKit Voice Assistant project.
+site_author: Cogent Infotech
+
+nav:
+  - Home: index.md
+  - Python Backend Setup: backend_setup.md
+  - Frontend Setup: frontend_setup.md
+  - Environment Variables: env_vars.md
+  - Running the Project: running.md
+  - Troubleshooting: troubleshooting.md
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - search.highlight
+    - search.suggest
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: 'indigo'
+      accent: 'indigo'
+      toggle:
+        icon: material/toggle-switch-off-outline
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: 'indigo'
+      accent: 'indigo'
+      toggle:
+        icon: material/toggle-switch
+        name: Switch to light mode
+
+markdown_extensions:
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - toc:
+      permalink: true

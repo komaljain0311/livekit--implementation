@@ -1,0 +1,17 @@
+livekit-agents
+livekit-plugins-openai
+livekit-plugins-silero
+livekit-plugins-noise-cancellation
+mem0ai
+requests
+python-dotenv
+duckduckgo-search
+openai
+langchain
+langchain-openai
+chromadb
+pydantic
+llama-index
+livekit-plugins-deepgram
+llama-index-vector-stores-chroma
+sentence-transformers
